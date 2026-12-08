@@ -1,0 +1,24 @@
+attendance = int(input("Enter attendance percentage: "))
+lab = int(input("Enter lab completion percentage: "))
+marks = int(input("Enter internal marks: "))
+fees = input("Fees paid? (yes/no): ").lower()
+
+if attendance >= 75 and lab >= 80 and marks >= 40 and fees == "yes":
+
+    print("Eligible for examination")
+
+else:
+
+    print("Not eligible")
+
+    if attendance < 75:
+        print("Attendance is insufficient")
+
+    if lab < 80:
+        print("Lab completion is insufficient")
+
+    if marks < 40:
+        print("Internal marks are insufficient")
+
+    if fees != "yes":
+        print("Pay pending fees")
